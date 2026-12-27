@@ -18,7 +18,9 @@ if(orderForm) orderForm.addEventListener("submit",event=>{
   const name=document.getElementById("customerName").value.trim();
   const phone=document.getElementById("customerPhone").value.trim();
   const address=document.getElementById("customerAddress").value.trim();
-  const subject=encodeURIComponent("தாய்நிலம் இணையவழி முன்பதிவு");
-  const body=encodeURIComponent("பெயர்: "+name+"\nதொலைபேசி: "+phone+"\nமுகவரி: "+address+"\n\nதெரிவுசெய்த வெளியீடுகள்:\n- "+cart.join("\n- ")+"\n\nவிலை மற்றும் விநியோகத்தை உறுதிப்படுத்தவும்.");
+  const payment=document.getElementById("paymentMethod").value;
+  if(payment==="card"){alert("Visa / Mastercard கட்டணம் PayHere அனுமதி மற்றும் பாதுகாப்பான இணைப்பு கிடைத்த பின்னர் செயல்படுத்தப்படும். தற்போது வங்கி வைப்பு முறையைத் தேர்ந்தெடுக்கவும்.");return;}
+  const subject=encodeURIComponent("தாய்நிலம் இணையவழி முன்பதிவு – வங்கி வைப்பு");
+  const body=encodeURIComponent("நிறுவனம்: THAAINILAM PUBLICATION (PVT) LTD\nபெயர்: "+name+"\nதொலைபேசி: "+phone+"\nவிநியோக முகவரி: "+address+"\nகட்டண முறை: வங்கி வைப்பு / வங்கிப் பரிமாற்றம்\n\nதெரிவுசெய்த வெளியீடுகள்:\n- "+cart.join("\n- ")+"\n\nதயவுசெய்து இறுதித் தொகை, விநியோகக் கட்டணம் மற்றும் நிறுவன வங்கிக் கணக்கு விபரங்களை உறுதிப்படுத்தி அனுப்பவும். வைப்புச் சீட்டு / பரிவர்த்தனை ஆதாரத்தை எங்கு அனுப்புவது என்பதையும் தெரிவிக்கவும்.");
   window.location.href="mailto:thaainilampublications@gmail.com?subject="+subject+"&body="+body;
 });
