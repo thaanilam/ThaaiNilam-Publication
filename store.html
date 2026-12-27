@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="தாய்நிலம் பதிப்பகம் – சஞ்சிகைகள் மற்றும் நூல்களுக்கான இணையவழி விற்பனை.">
+<title>விற்பனை | தாய்நிலம் பதிப்பகம்</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">தா</span><span><strong>தாய்நிலம்</strong><small>பதிப்பகம் · THAAINILAM PUBLICATIONS</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="மெனுவைத் திற" aria-expanded="false">☰</button>
+<nav id="mainNav"><a href="index.html">முகப்பு</a><a href="#catalog">வெளியீடுகள்</a><a href="#order">கொள்வனவு</a><a href="index.html#contact">தொடர்புக்கு</a></nav></header>
+<main>
+<section class="store-hero"><p class="section-kicker">THAAINILAM ONLINE BOOKSHOP</p><h1>வாசிப்பைத் தேர்ந்தெடுங்கள்</h1><p>தாய்நிலம் மற்றும் முல்லை சஞ்சிகைகள், நூல் வெளியீடுகள்.</p><a class="btn btn-primary" href="#catalog">வெளியீடுகளைப் பார்வையிட</a></section>
+<section class="store-layout section" id="catalog">
+<div class="store-main"><div class="section-heading"><div><div class="section-kicker">விற்பனைப் பட்டியல்</div><h2>எங்கள் வெளியீடுகள்</h2></div></div>
+<div class="store-grid">
+<article class="store-card"><div class="store-cover cover-thaai"><span>தாய்நிலம்</span><small>மாத இதழ்</small><b>பாரம்பரியத்தின் இதயம்</b></div><div class="store-info"><span class="tag">பல்சுவை மாத இதழ்</span><h3>தாய்நிலம் மாத இதழ்</h3><p>இலக்கியம், பண்பாடு, அறிவியல், வரலாறு, சுற்றுலா மற்றும் இயற்கை.</p><strong class="price">விலை: தொடர்புகொள்ளவும்</strong><button class="btn btn-primary add-to-cart" data-product="தாய்நிலம் மாத இதழ்">கூடையில் சேர்க்க</button></div></article>
+<article class="store-card"><div class="store-cover cover-mullai"><span>முல்லை</span><small>சிறுவர் சஞ்சிகை</small><b>கற்பனைக்கு சிறகுகள்</b><i>✿</i></div><div class="store-info"><span class="tag">சிறுவர் வெளியீடு</span><h3>முல்லை சிறுவர் சஞ்சிகை</h3><p>சிறுவர்களின் வாசிப்பு, சிந்தனை மற்றும் படைப்பாற்றலை ஊக்குவிக்கும் இதழ்.</p><strong class="price">விலை: ரூ. 100.00</strong><button class="btn btn-primary add-to-cart" data-product="முல்லை சிறுவர் சஞ்சிகை">கூடையில் சேர்க்க</button></div></article>
+<article class="store-card"><div class="store-cover cover-books"><span>தாய்நிலம்</span><small>நூல் வெளியீடுகள்</small><b>சொற்களில் ஒரு உலகம்</b><i>❧</i></div><div class="store-info"><span class="tag">நூல்கள்</span><h3>நூல் வெளியீடுகள்</h3><p>தமிழ் இலக்கியம், ஆய்வு, வரலாறு மற்றும் பண்பாடு சார்ந்த நூல்கள்.</p><strong class="price">நூல் பட்டியல் விரைவில்</strong><button class="btn btn-primary add-to-cart" data-product="நூல் வெளியீடுகள்">விவரம் கோருக</button></div></article>
+</div></div>
+<aside class="basket" id="order"><div class="section-kicker">உங்கள் தெரிவுகள்</div><h2>கொள்வனவுக் கூடை</h2><ul id="cartItems" class="cart-items"><li class="empty-cart">இதுவரை எந்தப் பொருளும் சேர்க்கப்படவில்லை.</li></ul>
+<form id="orderForm"><label for="customerName">உங்கள் பெயர்</label><input id="customerName" name="customerName" required placeholder="பெயரை உள்ளிடவும்"><label for="customerPhone">தொலைபேசி இலக்கம்</label><input id="customerPhone" name="customerPhone" required type="tel" placeholder="தொலைபேசி இலக்கம்"><label for="customerAddress">விநியோக முகவரி</label><textarea id="customerAddress" name="customerAddress" required rows="3" placeholder="முகவரியை உள்ளிடவும்"></textarea><p class="order-note">இது ஆரம்பகட்ட முன்பதிவு வசதி. உங்கள் கோரிக்கை மின்னஞ்சல் மூலம் அனுப்பப்படும்; கட்டணம் மற்றும் விநியோகம் பின்னர் உறுதிப்படுத்தப்படும்.</p><button class="btn btn-primary order-submit" type="submit">முன்பதிவைக் கோருக</button></form>
+</aside></section>
+</main>
+<footer><a class="footer-brand" href="index.html">தாய்நிலம் பதிப்பகம்</a><span>© <span id="year"></span> ThaaiNilam Publications.</span></footer>
+<script src="script.js"></script><script src="store.js"></script>
+</body></html>
